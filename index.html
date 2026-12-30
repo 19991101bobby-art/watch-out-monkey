@@ -1,10 +1,215 @@
 <!DOCTYPE html>
-<html>
-<head><title>Watch Out Monkey VR</title></head>
-<body style="font-family: sans-serif; max-width: 700px; margin: 40px auto; padding: 20px;">
-  <h1>Watch Out Monkey</h1>
-  <p>A VR gorilla locomotion game developed by Bobby Lamar for Meta Quest.</p>
-  <p>Contact: 19991101bobby@gmail.com</p>
-  <p><a href="privacy.html">Privacy Policy</a></p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play WOM — VR Game Studio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #0d0f14;
+      color: #f3f4f6;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #161b26 0%, #0d0f14 100%);
+      border-bottom: 1px solid #262d3d;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(34, 197, 94, 0.15);
+      color: #4ade80;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(34, 197, 94, 0.3);
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 0.75rem;
+      color: #ffffff;
+    }
+
+    header p {
+      max-width: 600px;
+      margin: 0 auto 2rem auto;
+      font-size: 1.15rem;
+      color: #9ca3af;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #22c55e;
+      color: #052e16;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 0.85rem 1.75rem;
+      border-radius: 8px;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background-color: #4ade80;
+      transform: translateY(-2px);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+
+    .section-title {
+      font-size: 1.85rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      color: #ffffff;
+    }
+
+    .game-card {
+      background-color: #161b26;
+      border: 1px solid #262d3d;
+      border-radius: 14px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .game-tag {
+      color: #60a5fa;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .game-card h3 {
+      font-size: 1.75rem;
+      color: #ffffff;
+    }
+
+    .game-card p {
+      color: #d1d5db;
+      max-width: 720px;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.5rem;
+    }
+
+    .feature-pill {
+      background-color: #1f2737;
+      color: #e5e7eb;
+      font-size: 0.85rem;
+      padding: 0.35rem 0.8rem;
+      border-radius: 6px;
+      border: 1px solid #323c52;
+    }
+
+    .about-box {
+      margin-top: 3.5rem;
+      background-color: #131720;
+      border: 1px solid #222938;
+      border-radius: 14px;
+      padding: 2rem;
+    }
+
+    .about-box p {
+      color: #9ca3af;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      border-top: 1px solid #262d3d;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+
+    .footer-links {
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    .footer-links a {
+      color: #9ca3af;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">VR Game Studio</div>
+    <h1>Play WOM</h1>
+    <p>Building fast-paced, physics-driven multiplayer VR experiences for Meta Quest.</p>
+    <a href="#games" class="btn">Explore Our Games</a>
+  </header>
+
+  <main class="container" id="games">
+    <h2 class="section-title">Featured Title</h2>
+
+    <div class="game-card">
+      <span class="game-tag">Meta Horizon Store</span>
+      <h3>Watch Out Monkey</h3>
+      <p>
+        Swing, climb, and tag your way through chaotic multiplayer arenas using intuitive arm-swinging locomotion. Customize your monkey with unlockable cosmetics, team up with friends in voice chat, and master every map.
+      </p>
+      <div class="features">
+        <span class="feature-pill">Physics Locomotion</span>
+        <span class="feature-pill">Multiplayer &amp; Voice Chat</span>
+        <span class="feature-pill">Custom Cosmetics</span>
+        <span class="feature-pill">Meta Quest</span>
+      </div>
+    </div>
+
+    <div class="about-box">
+      <h2 class="section-title">About Play WOM</h2>
+      <p>
+        Play WOM is an independent virtual reality development studio focused on creating fun, social, and high-energy VR games.
+      </p>
+      <p>
+        <strong>Contact &amp; Support:</strong> <a href="mailto:19991101bobby@gmail.com" style="color: #4ade80;">19991101bobby@gmail.com</a>
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:19991101bobby@gmail.com">Contact</a>
+    </div>
+    <p>&copy; 2026 Play WOM. All rights reserved.</p>
+  </footer>
+
 </body>
 </html>
